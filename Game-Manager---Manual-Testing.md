@@ -1,4 +1,4 @@
-### ### #  Manual Test
+#  Manual Test
 ## User Login
 1)	User opens application
 2)	User clicks login
