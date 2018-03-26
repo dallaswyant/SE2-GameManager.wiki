@@ -7,5 +7,7 @@ This application is designed to manage a users games and their states. Once load
 
 ## Documentation
 [Requirements](https://github.com/dallaswyant/SE2-GameManager/wiki/Game-Manager---Requirements)
+
 [Tests](https://github.com/dallaswyant/SE2-GameManager/wiki/Game-Manager---Tests)
+
 [Use Cases](https://github.com/dallaswyant/SE2-GameManager/wiki/Game-Manager---Use-Cases)
