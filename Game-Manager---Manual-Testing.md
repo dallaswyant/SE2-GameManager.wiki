@@ -1,5 +1,7 @@
 #  **Manual Test**
 
+***
+
 ## **User Login**
 1)	User opens application
 2)	User clicks login
@@ -13,8 +15,8 @@ _2A) User exits application_
 _3B) User exits application_
 
 ### _User login again_
-`_4C) User clicks login_`
-`_5C) User exits application_`
+* _4C) User clicks login_
+* _5C) User exits application_
 
 ## **User In-Progress Game**
 1)	User opens application
