@@ -12,4 +12,3 @@ This application is designed to manage a users games and their states. Once load
 
 [Use Cases](https://github.com/dallaswyant/SE2-GameManager/wiki/Game-Manager---Use-Cases)
 
-[Manual Test](https://github.com/dallaswyant/SE2-GameManager/wiki/Game-Manager---Manual-Test)
