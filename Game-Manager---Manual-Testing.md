@@ -1,6 +1,6 @@
-#  Manual Test
+#  **Manual Test**
 
-## User Login
+## **User Login**
 1)	User opens application
 2)	User clicks login
 3)	User clicks logout
@@ -16,7 +16,7 @@ _3B) User exits application_
 _4C) User clicks login_
 _5C) User exits application_
 
-## User In-Progress Game
+## **User In-Progress Game**
 1)	User opens application
 2)	User clicks the login button
 3)	User selects one of the preloaded games
@@ -35,7 +35,7 @@ _7B) User selects game_
 _8B) User clicks return to game list_
 _9B) User exits application_
 
-## User Completed Game
+## **User Completed Game**
 1)	User opens application
 2)	User clicks the login button
 3)	User clicks Completed Games tab
@@ -44,7 +44,7 @@ _9B) User exits application_
 6)	User clicks logout
 7)	User exits application
 
-## User creates New Game
+## **User creates New Game**
 1)	User opens application
 2)	User clicks login
 3)	User clicks New Game
@@ -93,7 +93,7 @@ _15D) User exits Application_
 _4E) User clicks cancel_
 _5E) User exits application_
 
-## User In-Progress to Complete
+## **User In-Progress to Complete**
 1)	User opens application
 2)	User clicks login
 3)	User right clicks an In Progress Game
@@ -116,7 +116,7 @@ _9B) User exits application_
 _4C) User hits escape key or clicks off somewhere_
 _5C) User exits application_
 
-## User adds player In-Progress
+## **User adds player In-Progress**
 1)	User opens application
 2)	User clicks login
 3)	User selects an In-Progress game
@@ -142,7 +142,7 @@ _8B) Player is set to 0 points by default_
 _7C) User clicks cancel_
 _8C) Window is closed and no player is added_
 
-## User edits In-Progress player
+## **User edits In-Progress player**
 1)	User opens application
 2)	User clicks login
 3)	User selects an In-Progress game
