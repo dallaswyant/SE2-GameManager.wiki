@@ -31,7 +31,7 @@ _5A) User decreases points_
 _6A) User exits application_
 
 ### _User re-opens game_
-_7B) User selects game _
+_7B) User selects game_
 _8B) User clicks return to game list_
 _9B) User exits application_
 
