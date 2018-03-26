@@ -9,10 +9,10 @@
 4)	User exits application
 
 ### _User exits before login_
-_2A) User exits application_
+* _2A) User exits application_
 
 ### _User exit before logout_
-_3B) User exits application_
+* _3B) User exits application_
 
 ### _User login again_
 * _4C) User clicks login_
@@ -29,13 +29,13 @@ _3B) User exits application_
 8)	User exits application
 
 ### _User decreases points_
-_5A) User decreases points_
-_6A) User exits application_
+* _5A) User decreases points_
+* _6A) User exits application_
 
 ### _User re-opens game_
-_7B) User selects game_
-_8B) User clicks return to game list_
-_9B) User exits application_
+* _7B) User selects game_
+* _8B) User clicks return to game list_
+* _9B) User exits application_
 
 ## **User Completed Game**
 1)	User opens application
@@ -58,42 +58,42 @@ _9B) User exits application_
 9)	User exits application
 
 ### _User does not input name_
-_4A) User clicks Confirm & Add_
-_5A) User clicks ok on error message_
-_6A) User tries to trick system by typing null in name_
-_7A) User clicks Confirm & Add_
-_8A) User sees game called null was created_
-_9A) User exits application_
+* _4A) User clicks Confirm & Add_
+* _5A) User clicks ok on error message_
+* _6A) User tries to trick system by typing null in name_
+* _7A) User clicks Confirm & Add_
+* _8A) User sees game called null was created_
+* _9A) User exits application_
 
 ### _User does not select increment_
-_5B) User selects number of players_
-_6B) User clicks confirm & Add_
-_7B) User sees default increment as one_
-_8B) User exits application_
+* _5B) User selects number of players_
+* _6B) User clicks confirm & Add_
+* _7B) User sees default increment as one_
+* _8B) User exits application_
 
 ### _User does not select number of player_
-_6C) User clicks Confirm & Add_
-_7C) User sees default number of players is one_
-_8C) User exits application_
+* _6C) User clicks Confirm & Add_
+* _7C) User sees default number of players is one_
+* _8C) User exits application_
 
 ### _User edits players_
-_7D) User selects a player_
-_8D) User double clicks player name_
-_9D) User inputs name_
-_10D) User hits enter key_
-	_10D.2) User Does not hit enter_
-	_11D.2) Value is not changed_
-_11D) User double clicks player score value_
-_12D) User inputs score value_
-_13D) User hits enter key_
-	_13D.2) User does not hit enter_
-	_14D.2) Value is not changed_
-_14D) User clicks Confirm & Add_
-_15D) User exits Application_
+* _7D) User selects a player_
+* _8D) User double clicks player name_
+* _9D) User inputs name_
+* _10D) User hits enter key_
+* 	_10D.2) User Does not hit enter_
+* 	_11D.2) Value is not changed_
+* _11D) User double clicks player score value_
+* _12D) User inputs score value_
+* _13D) User hits enter key_
+* 	_13D.2) User does not hit enter_
+* 	_14D.2) Value is not changed_
+* _14D) User clicks Confirm & Add_
+* _15D) User exits Application_
 
 ### _User Cancels_
-_4E) User clicks cancel_
-_5E) User exits application_
+* _4E) User clicks cancel_
+* _5E) User exits application_
 
 ## **User In-Progress to Complete**
 1)	User opens application
@@ -105,18 +105,18 @@ _5E) User exits application_
 7)	User exits application
 
 ### _User right clicks Completed Game_
-_3A) User right clicks completed game_
-_4A) Completed game stats are shown_
-_5A) User exits application_
+* _3A) User right clicks completed game_
+* _4A) Completed game stats are shown_
+* _5A) User exits application_
 
 ### _User re-logs to check completed_
-_7B) User clicks login_
-_8B) User selects completed tab_
-_9B) User exits application_
+* _7B) User clicks login_
+* _8B) User selects completed tab_
+* _9B) User exits application_
 
 ### _User right clicks but does not mark completed _
-_4C) User hits escape key or clicks off somewhere_
-_5C) User exits application_
+* _4C) User hits escape key or clicks off somewhere_
+* _5C) User exits application_
 
 ## **User adds player In-Progress**
 1)	User opens application
@@ -131,18 +131,18 @@ _5C) User exits application_
 10)	User exits application
 
 ### _User does not input name_
-_5A) User does not input name_
-_6A) User inputs points_
-_7A) User cannot click confirm_
+* _5A) User does not input name_
+* _6A) User inputs points_
+* _7A) User cannot click confirm_
 
 ### _User does not input points_
-_6B) User does not input points_
-_7B) User clicks confirm_
-_8B) Player is set to 0 points by default_
+* _6B) User does not input points_
+* _7B) User clicks confirm_
+* _8B) Player is set to 0 points by default_
 
 ### _User clicks cancel_
-_7C) User clicks cancel_
-_8C) Window is closed and no player is added_
+* _7C) User clicks cancel_
+* _8C) Window is closed and no player is added_
 
 ## **User edits In-Progress player**
 1)	User opens application
@@ -158,22 +158,22 @@ _8C) Window is closed and no player is added_
 11)	User exits application
 
 ### _User does not change name_
-_6A) User does not input name_
-_7A) User clicks confirm_
-_8A) Name is not changed_
+* _6A) User does not input name_
+* _7A) User clicks confirm_
+* _8A) Name is not changed_
 
 ### _User does not change points_
-_7B) User does not input points_
-_8B) User clicks confirm_
-_9B) Points are not changed_
+* _7B) User does not input points_
+* _8B) User clicks confirm_
+* _9B) Points are not changed_
 
 ### _User clicks delete_
-_6C) User clicks delete_
-_7C) Player is deleted from game_
+* _6C) User clicks delete_
+* _7C) Player is deleted from game_
 
 ### _User clicks cancel_
-_8D) User clicks cancel_
-_9D) Nothing is changed_
+* _8D) User clicks cancel_
+* _9D) Nothing is changed_
 
 
 
