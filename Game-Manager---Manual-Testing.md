@@ -42,11 +42,12 @@
 * _10B) User exits application_
 
 ## **User Completed Game**
-1)	User opens application
-2)	User clicks the login button
 3)	User clicks Completed Games tab
+3)	The completed tab opens
 4)	User selects a completed game
+4)	The complete game menu opens
 5)	User clicks return to game list
+5)	The user is returned to the completed games list
 6)	User clicks logout
 7)	User exits application
 
