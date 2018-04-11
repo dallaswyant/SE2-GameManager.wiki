@@ -127,10 +127,13 @@
 
 ## **User adds player In-Progress**
 1)	User selects an In-Progress game
+1)	The in-Progress game menu is opened
 4)	User clicks add player
+4)	The add player menu is opened
 5)	User inputs name
 6)	User inputs points
 7)	User clicks confirm
+7)	The new player is added to the game
 8)	User returns to game list
 9)	User clicks logout
 10)	User exits application
