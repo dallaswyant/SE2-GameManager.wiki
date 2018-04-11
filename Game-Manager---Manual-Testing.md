@@ -21,9 +21,8 @@
 * _5C) User exits application_
 
 ## **User In-Progress Game**
-1)	User opens application
-2)	User clicks the login button
-3)	User selects one of the preloaded games
+1)	User selects one of the preloaded games
+2)	Preloaded game menu opens
 4)	User selects a preloaded player
 5)	User increases points
 6)	User clicks return to game list
