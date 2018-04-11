@@ -5,8 +5,10 @@
 ## **User Login**
 1)	User opens application
 2)	User clicks login
-3)	User clicks logout
-4)	User exits application
+3)	In-Progress game list view appears
+4)	User clicks logout
+5)	Login menu appears
+6)	User exits application
 
 ### _User exits before login_
 * _2A) User exits application_
