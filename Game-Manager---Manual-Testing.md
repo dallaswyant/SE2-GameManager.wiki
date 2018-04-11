@@ -26,6 +26,7 @@
 4)	User selects a preloaded player
 5)	User increases points
 6)	User clicks return to game list
+6)	In-Porgress menu appears
 7)	User clicks logout button application
 8)	User exits application
 
