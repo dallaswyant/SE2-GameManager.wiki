@@ -52,13 +52,13 @@
 7)	User exits application
 
 ## **User creates New Game**
-1)	User opens application
-2)	User clicks login
 3)	User clicks New Game
+3)	The new game creation menu opens
 4)	User inputs Game Name
 5)	User Selects point increment value
 6)	User selects number of players
 7)	User clicks Confirm & Add
+7)	In-progress menu opens with new game on list
 8)	User clicks logout
 9)	User exits application
 
@@ -98,7 +98,8 @@
 
 ### _User Cancels_
 * _4E) User clicks cancel_
-* _5E) User exits application_
+* _5E) The In-Progress menu opens with no new game added_
+* _6E) User exits application_
 
 ## **User In-Progress to Complete**
 1)	User opens application
