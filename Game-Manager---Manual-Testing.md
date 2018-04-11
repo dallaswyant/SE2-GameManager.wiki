@@ -42,7 +42,7 @@
 * _10B) User exits application_
 
 ## **User Completed Game**
-3)	User clicks Completed Games tab
+1)	User clicks Completed Games tab
 3)	The completed tab opens
 4)	User selects a completed game
 4)	The complete game menu opens
@@ -52,7 +52,7 @@
 7)	User exits application
 
 ## **User creates New Game**
-3)	User clicks New Game
+1)	User clicks New Game
 3)	The new game creation menu opens
 4)	User inputs Game Name
 5)	User Selects point increment value
@@ -102,7 +102,7 @@
 * _6E) User exits application_
 
 ## **User In-Progress to Complete**
-3)	User right clicks an In Progress Game
+1)	User right clicks an In Progress Game
 4)	User clicks Mark Game Completed
 5)	User clicks the Completed Games tab
 5)	The completed tab list now contains the game
@@ -126,9 +126,7 @@
 * _6C) User exits application_
 
 ## **User adds player In-Progress**
-1)	User opens application
-2)	User clicks login
-3)	User selects an In-Progress game
+1)	User selects an In-Progress game
 4)	User clicks add player
 5)	User inputs name
 6)	User inputs points
@@ -152,9 +150,7 @@
 * _8C) Window is closed and no player is added_
 
 ## **User edits In-Progress player**
-1)	User opens application
-2)	User clicks login
-3)	User selects an In-Progress game
+1)	User selects an In-Progress game
 4)	User right clicks existing player
 5)	User clicks edit player
 6)	User inputs player name
