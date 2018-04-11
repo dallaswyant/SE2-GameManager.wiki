@@ -25,8 +25,9 @@
 2)	Preloaded game menu opens
 4)	User selects a preloaded player
 5)	User increases points
+5)	Players points value increase
 6)	User clicks return to game list
-6)	In-Porgress menu appears
+6)	In-Progress menu appears
 7)	User clicks logout button application
 8)	User exits application
 
@@ -35,9 +36,10 @@
 * _6A) User exits application_
 
 ### _User re-opens game_
-* _7B) User selects game_
-* _8B) User clicks return to game list_
-* _9B) User exits application_
+* _7B) User selects same game_
+* _8B) The game menu opens_
+* _9B) User clicks return to game list_
+* _10B) User exits application_
 
 ## **User Completed Game**
 1)	User opens application
