@@ -154,11 +154,14 @@
 
 ## **User edits In-Progress player**
 1)	User selects an In-Progress game
+1)	The in-progress game menu opens
 4)	User right clicks existing player
 5)	User clicks edit player
+5)	The edit player menu opens
 6)	User inputs player name
 7)	User inputs points
 8)	User clicks confirm
+8)	The in-progress edited player is now edited
 9)	User returns to game list
 10)	User logouts
 11)	User exits application
