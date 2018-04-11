@@ -102,11 +102,10 @@
 * _6E) User exits application_
 
 ## **User In-Progress to Complete**
-1)	User opens application
-2)	User clicks login
 3)	User right clicks an In Progress Game
 4)	User clicks Mark Game Completed
 5)	User clicks the Completed Games tab
+5)	The completed tab list now contains the game
 6)	User clicks logout
 7)	User exits application
 
@@ -118,11 +117,13 @@
 ### _User re-logs to check completed_
 * _7B) User clicks login_
 * _8B) User selects completed tab_
-* _9B) User exits application_
+* _9B) The game is still on list_
+* _10B) User exits application_
 
 ### _User right clicks but does not mark completed _
 * _4C) User hits escape key or clicks off somewhere_
-* _5C) User exits application_
+* _5C) The game is not marked complete_
+* _6C) User exits application_
 
 ## **User adds player In-Progress**
 1)	User opens application
